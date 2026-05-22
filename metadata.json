@@ -1,0 +1,6 @@
+{
+  "name": "Dian_Dolima",
+  "description": "Plateforme de commande et de gestion de street-food africaine - Commande, suivi de livraison et espace administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
